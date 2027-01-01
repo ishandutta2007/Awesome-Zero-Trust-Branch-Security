@@ -54,28 +54,28 @@ The global Zero Trust Branch Security and SASE market is valued at **$15B–$20B
 
 ## 🔓 Open-Source GitHub Projects
 
-- **[Tailscale](https://github.com/tailscale/tailscale)** [![GitHub stars](https://img.shields.io/github/stars/tailscale/tailscale?style=social&color=white)](https://github.com/tailscale/tailscale/stargazers)  
+- **[Tailscale](https://github.com/tailscale/tailscale)** [![GitHub_Stars](https://img.shields.io/github/stars/tailscale/tailscale?style=social&color=white)](https://github.com/tailscale/tailscale/stargazers)  
   **Zero-config WireGuard-based mesh VPN**—provides identity-based access control, subnet routing for branch offices, and exit nodes without opening inbound firewall ports. **Best for**: teams wanting fast, identity-aware branch-to-branch and remote access overlays.
 
-- **[NetBird](https://github.com/netbirdio/netbird)** [![GitHub stars](https://img.shields.io/github/stars/netbirdio/netbird?style=social&color=white)](https://github.com/netbirdio/netbird/stargazers)  
+- **[NetBird](https://github.com/netbirdio/netbird)** [![GitHub_Stars](https://img.shields.io/github/stars/netbirdio/netbird?style=social&color=white)](https://github.com/netbirdio/netbird/stargazers)  
   **Open-source zero-trust networking platform**—combines WireGuard with SSO/MFA identity providers, granular access policies, and network routing for self-hosted branch and site-to-site connectivity. **Best for**: organizations wanting a self-hosted zero-trust overlay with centralized policy management.
 
-- **[Wazuh](https://github.com/wazuh/wazuh)** [![GitHub stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
+- **[Wazuh](https://github.com/wazuh/wazuh)** [![GitHub_Stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
   **Open-source SIEM/XDR**—centralized security visibility, log analysis, and alerting for branch and SASE lab environments. **Best for**: teams wanting open-source security monitoring for SASE lab or branch environments.
 
-- **[Suricata](https://github.com/OISF/suricata)** [![GitHub stars](https://img.shields.io/github/stars/OISF/suricata?style=social&color=white)](https://github.com/OISF/suricata/stargazers)  
+- **[Suricata](https://github.com/OISF/suricata)** [![GitHub_Stars](https://img.shields.io/github/stars/OISF/suricata?style=social&color=white)](https://github.com/OISF/suricata/stargazers)  
   **Open-source IPS/IDS engine**—inline inspection with ET Open rules and EVE JSON logging for branch edge threat detection. **Best for**: teams wanting open-source threat detection at the branch edge.
 
-- **[OPNsense](https://github.com/opnsense/core)** [![GitHub stars](https://img.shields.io/github/stars/opnsense/core?style=social&color=white)](https://github.com/opnsense/core/stargazers)  
+- **[OPNsense](https://github.com/opnsense/core)** [![GitHub_Stars](https://img.shields.io/github/stars/opnsense/core?style=social&color=white)](https://github.com/opnsense/core/stargazers)  
   **Open-source FreeBSD-based firewall and routing platform**—supports WireGuard, IPsec, Suricata IDS/IPS, and VLAN microsegmentation for branch appliances. **Best for**: teams building custom open-source branch security gateways.
 
-- **[OpenZiti](https://github.com/openziti/ziti)** [![GitHub stars](https://img.shields.io/github/stars/openziti/ziti?style=social&color=white)](https://github.com/openziti/ziti/stargazers)  
+- **[OpenZiti](https://github.com/openziti/ziti)** [![GitHub_Stars](https://img.shields.io/github/stars/openziti/ziti?style=social&color=white)](https://github.com/openziti/ziti/stargazers)  
   **Open-source zero-trust networking fabric** (Apache 2.0)—cryptographic identity for every participant, "dark services" that never listen publicly, three deployment models (network, host, embedded SDK), and real-time policy revocation . **Used in OpenSASE-Lab** for ZTNA—provides mTLS everywhere and identity-based access without exposing public ports . **Best for**: teams wanting a fully self-hosted zero-trust fabric for branch or overlay connectivity—accepting that you operate the controller, routers, and identity management yourself .
 
-- **[FlexiWAN](https://github.com/flexiwan/flexiwan)** [![GitHub stars](https://img.shields.io/github/stars/flexiwan/flexiwan?style=social&color=white)](https://github.com/flexiwan/flexiwan/stargazers)  
+- **[FlexiWAN](https://github.com/flexiwan/flexiwan)** [![GitHub_Stars](https://img.shields.io/github/stars/flexiwan/flexiwan?style=social&color=white)](https://github.com/flexiwan/flexiwan/stargazers)  
   **Open-source SD-WAN controller and edge**—WireGuard-based overlay networking with a self-hosted controller (free signup required). **Best for**: teams wanting open-source SD-WAN for labs or small deployments—accepting that it is not a turnkey enterprise platform.
 
-- **[OpenSASE-Lab](https://github.com/abiolaogu/SASE-SDWAN)** [![GitHub stars](https://img.shields.io/github/stars/abiolaogu/SASE-SDWAN?style=social&color=white)](https://github.com/abiolaogu/SASE-SDWAN/stargazers)  
+- **[OpenSASE-Lab](https://github.com/abiolaogu/SASE-SDWAN)** [![GitHub_Stars](https://img.shields.io/github/stars/abiolaogu/SASE-SDWAN?style=social&color=white)](https://github.com/abiolaogu/SASE-SDWAN/stargazers)  
   **Fully reproducible SASE security lab**—implements enterprise-grade **SD-WAN, ZTNA, IPS, and SIEM** all running locally via **Docker Compose** . **Components**: **SD-WAN** (FlexiWAN—WireGuard-based overlay networking with 3 branch sites), **Security PoP** (Suricata + Unbound—IPS/IDS and secure DNS with policy enforcement), **ZTNA** (OpenZiti—Zero Trust access to private apps with no public ports), **SIEM** (Wazuh—centralized security visibility and alerting) . **Best for**: teams wanting a hands-on, reproducible SASE lab for learning or validating branch security designs—accepting that it is a lab, not a production platform .
 
 **Frameworks for building custom systems**: For **a fully reproducible SASE lab with SD-WAN, ZTNA, IPS, and SIEM**, **OpenSASE-Lab** provides FlexiWAN, OpenZiti, Suricata, and Wazuh orchestrated via Docker Compose—accepting that it is a lab, not a production platform . For **a fully self-hosted zero-trust fabric for branch connectivity**, **OpenZiti** provides cryptographic identity for every participant and dark-by-default services—used in OpenSASE-Lab for ZTNA . For **open-source SD-WAN**, **FlexiWAN** provides a WireGuard-based overlay with a self-hosted controller. For **open-source IPS/IDS**, **Suricata** provides inline inspection with ET Open rules. **No open-source project matches Zscaler's Zero Trust Branch architecture** (every device a network-of-one, sessions brokered by the Exchange) or **Cato's purpose-built global backbone with 75+ PoPs and single-pass security**—those are commercial platform capabilities .
