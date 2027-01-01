@@ -1,6 +1,6 @@
 # Awesome-Zero-Trust-Branch-Security
 
-# Top Zero Trust Branch Security Ecosystem
+## Top Zero Trust Branch Security Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Branch Microsegmentation, SD-Branch Convergence & Self-Hosted SASE Labs*  
